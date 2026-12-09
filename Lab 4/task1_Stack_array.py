@@ -5,6 +5,7 @@
 # Maximum size of stack
 MAX_SIZE = 5
 
+
 # Create static array
 stack = [None] * MAX_SIZE
 
